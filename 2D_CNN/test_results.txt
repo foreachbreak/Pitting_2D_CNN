@@ -1,0 +1,20 @@
+Test Accuracy: 37.50%
+
+Confusion Matrix:
+[[0 0 1 0]
+ [0 0 1 0]
+ [0 0 3 0]
+ [0 0 3 0]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Health       0.00      0.00      0.00         1
+   Pitting_L       0.00      0.00      0.00         1
+   Pitting_M       0.38      1.00      0.55         3
+   Pitting_H       0.00      0.00      0.00         3
+
+    accuracy                           0.38         8
+   macro avg       0.09      0.25      0.14         8
+weighted avg       0.14      0.38      0.20         8
+
